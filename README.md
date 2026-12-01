@@ -241,7 +241,7 @@ I play guitar and love tinkering with effects pedals, and I unwind with video ga
 
 [![GitHub](https://img.shields.io/badge/GitHub-DeluxeMovie-181717?style=for-the-badge&logo=github)](https://github.com/DeluxeMovie)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Angel--Garcia-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/angel-garcia-305394177/)
-[![Email](https://img.shields.io/badge/Email-you%40example.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](angeldgarcia2005@gmail.com)
+[![Email](https://img.shields.io/badge/Email-angeldgarcia%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](angeldgarcia2005@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt=""/>
 
