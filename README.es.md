@@ -183,15 +183,9 @@ El dueño sigue a su mascota hospitalizada desde el teléfono: inicio de sesión
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=DeluxeMovie&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estadísticas de GitHub"/>
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=DeluxeMovie&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes principales"/>
+<img src="https://streak-stats.demolab.com/?user=DeluxeMovie&theme=tokyonight&hide_border=true" alt="Racha de Github"/>
 
-<img src="https://streak-stats.demolab.com/?user=DeluxeMovie&theme=tokyonight&hide_border=true" alt="Racha de GitHub"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DeluxeMovie&theme=tokyonight" alt="Detalles del perfil" width="49%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DeluxeMovie&theme=tokyonight" alt="Repos por lenguaje" width="49%"/>
-
-<img src="https://ghchart.rshah.org/3DDC84/DeluxeMovie" alt="Gráfica de contribuciones" width="95%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DeluxeMovie&theme=tokyonight" alt="Detalles del perfil"/>
 
 </div>
 
@@ -240,9 +234,8 @@ Toco guitarra y me encanta experimentar con pedales de efectos; para desconectar
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-DeluxeMovie-181717?style=for-the-badge&logo=github)](https://github.com/DeluxeMovie)
-<!-- Agrega los tuyos: -->
-<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-tu--usuario-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/TU-USUARIO) -->
-<!-- [![Correo](https://img.shields.io/badge/Correo-tu%40correo.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu@correo.com) -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Angel--Garcia-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/angel-garcia-305394177/)
+[![Email](https://img.shields.io/badge/Email-angeldgarcia%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](angeldgarcia2005@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt=""/>
 
