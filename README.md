@@ -183,15 +183,9 @@ Owners follow their hospitalized pet from the phone: login, pet cards (photo, sp
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=DeluxeMovie&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=DeluxeMovie&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-
 <img src="https://streak-stats.demolab.com/?user=DeluxeMovie&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DeluxeMovie&theme=tokyonight" alt="Profile details" width="49%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DeluxeMovie&theme=tokyonight" alt="Repos per language" width="49%"/>
-
-<img src="https://ghchart.rshah.org/3DDC84/DeluxeMovie" alt="Contribution chart" width="95%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DeluxeMovie&theme=tokyonight" alt="Profile details"/>
 
 </div>
 
